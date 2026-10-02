@@ -1,7 +1,7 @@
 dnl
 dnl Configuration script for StringsUtil.
 dnl
-dnl Copyright © 2024 by Michael R Sweet.
+dnl Copyright © 2024-2026 by Michael R Sweet.
 dnl
 dnl Licensed under Apache License v2.0.  See the file "LICENSE" for more
 dnl information.
@@ -22,7 +22,7 @@ AC_PREREQ([2.69])
 
 
 dnl Package name and version...
-AC_INIT([StringsUtil], [1.2], [https://github.com/michaelrsweet/stringsutil/issues], [stringsutil], [https://www.msweet.org/stringsutil])
+AC_INIT([StringsUtil], [1.3], [https://github.com/michaelrsweet/stringsutil/issues], [stringsutil], [https://www.msweet.org/stringsutil])
 
 VERSION="AC_PACKAGE_VERSION"
 AC_SUBST([VERSION])
