@@ -1,7 +1,7 @@
 //
 // Core strings file functions for StringsUtil.
 //
-// Copyright © 2022 by Michael R Sweet.
+// Copyright © 2022-2026 by Michael R Sweet.
 //
 // Licensed under Apache License v2.0.  See the file "LICENSE" for more
 // information.
@@ -594,8 +594,6 @@ sfLoadString(sf_t       *sf,		// I - Localization strings
       _sfSetError(sf, "sfLoadString: Missing terminator on line %d.", linenum);
       goto error;
     }
-
-    dataptr ++;
 
     if (!_sfFindPair(sf, key))
     {

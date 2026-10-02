@@ -2,6 +2,12 @@ Changes in StringsUtil
 ======================
 
 
+v1.3 - YYYY-MM-DD
+-----------------
+
+- Fixed a potential string overrun in `sfLoadString`.
+
+
 v1.2 - 2025-12-19
 -----------------
 
